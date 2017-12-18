@@ -1,1 +1,1 @@
-Welcome to the metin2 wiki!
+Yakında metin 2 dev dersleri ile burdayız 👍 
